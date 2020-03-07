@@ -1,6 +1,6 @@
 Welcome to the rigel wiki!
 
 * Hardware
-* [CMC](../CMC)
+* [CMC](CMC)
 * Raspberry Pi
 
